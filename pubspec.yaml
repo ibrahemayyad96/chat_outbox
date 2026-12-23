@@ -1,8 +1,8 @@
 name: chat_outbox
 description: >-
-  The sync engine behind a reliable chat: optimistic sends with client IDs,
-  an ordered retrying outbox, idempotent merge of realtime updates, server-time
-  ordering, keyset pagination and read receipts. Works with any backend.
+  The sync engine behind a reliable chat: optimistic sends, an ordered
+  retrying outbox, idempotent realtime merge, keyset pagination and read
+  receipts. Works with any backend.
 version: 0.1.0
 repository: https://github.com/ibrahemayyad96/chat_outbox
 issue_tracker: https://github.com/ibrahemayyad96/chat_outbox/issues
